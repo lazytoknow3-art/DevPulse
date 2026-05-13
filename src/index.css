@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+  
+  --color-primary: var(--primary);
+  --color-surface: var(--bg-card);
+  --color-background: var(--bg-main);
+  --color-muted: var(--text-muted);
+  --color-border: var(--border-color);
+  --color-foreground: var(--text-main);
+}
+
+@layer base {
+  :root {
+    --primary: #3b82f6;
+    --surface: #070708;
+    --border-color: #27272a;
+    --bg-main: #070708;
+    --bg-card: #0a0a0b;
+    --text-main: #f4f4f5;
+    --text-muted: #71717a;
+  }
+
+  :root.light {
+    --bg-main: #fafafa;
+    --bg-card: #ffffff;
+    --text-main: #09090b;
+    --text-muted: #71717a;
+    --border-color: #e4e4e7;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    @apply transition-colors duration-300;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}

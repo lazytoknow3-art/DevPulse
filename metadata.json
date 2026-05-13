@@ -1,0 +1,6 @@
+{
+  "name": "DevPulse",
+  "description": "Enterprise-grade IT operations platform for incident management, deployment tracking, and operational analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
